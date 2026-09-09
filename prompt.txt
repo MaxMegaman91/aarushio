@@ -1,0 +1,35 @@
+I want to make a portfolio app that highlights my projects in two pages
+one page for front line projects:
+Mechanical Long-Pipe Caliper Gauge Prototype: 
+- **Category:** Hardware Engineering / CAD / Mechatronics
+- **Tech Stack:** CAD Modeling, Mechanical Design, Prototyping, Documentation (Team GNG1103 Project)
+- **Description:** Designed and constructed a precision mechanical long-pipe caliper gauge prototype built to solve real-world industrial measurement challenges for Canadian Nuclear Laboratories.
+- **Portfolio Highlight:** Shows your ability to work on cross-disciplinary engineering problems, take an idea through the full CAD and fabrication lifecycle, and deliver client-focused hardware solutions.
+
+### 3. OBD-II Vehicle Telemetry & Diagnostics Logger
+
+- **Category:** Systems & Automotive Tech / Scripting
+- **Tech Stack:** Python, ELM327 OBD-II Interface, Data Logging, Hardware Modding
+- **Description:** A custom Python logging script designed to interface with vehicle OBD-II diagnostic ports (ELM327) to capture real-time vehicle metrics, performance stats, and diagnostic data from your Ford Focus.
+- **Portfolio Highlight:** Perfect for showcasing practical systems programming, scripting, and an interest in applying software automation to real-world automotive hardware.
+
+### 4. AuraRank (`aurarank.ca`)
+
+- **Category:** Full-Stack & Web Applications
+- **Tech Stack:** React Native, Expo, TypeScript, JavaScript, Web Deployment
+- **Description:** A sleek, fully interactive web-based calculator application built from scratch and published live at aurarank.ca. It delivers a seamless responsive interface and dynamic scoring logic.
+- **Portfolio Highlight:** Proves your capability to design, build, test, and independently ship production-ready web applications to a live domain.
+
+
+and then a second page for smaller side projects:
+socket networking with kahoot and tic-tac-toe
+firetv remote control
+smart light remote control
+autohotkey shortcut creation
+automatic mail message notification client
+cricket player web scraper 
+youtube music downloader (including metadata writing)
+voice controlled YT shorts viewer
+
+most important idea is to keep it easy to add new sections for future projects, and keep spaces for pictures, videos, descriptions, and tags
+theme it around dark colors and gaming vibes (my favorite games are assasins creed and call of duty)
